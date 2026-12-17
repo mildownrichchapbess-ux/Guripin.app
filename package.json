@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "expo-location": "~56.0.26",
+    "@expo/vector-icons": "^15.0.2",
+    "react-native-paper": "4.9.2",
+    "react-native-webview": "13.16.1"
+  }
+}
